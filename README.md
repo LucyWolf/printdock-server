@@ -24,6 +24,8 @@ Same principle as PrintDock: **open standards only** (IPP/CUPS, eSCL/WSD, SNMP p
 
 - **Admin** (web interface): add printers, assign them to rooms/departments/users, see all ink and toner levels
   at a glance, trigger maintenance remotely (cleaning, reports), alerts (e.g. e-mail when toner is below 10 %).
+- **Report printers**: for models without a PrintDock template, the admin can report them from the web interface
+  (model, product number – no serial numbers, no addresses), like in the desktop app.
 - **User**: sees only their own printers with status and levels; logs in from the desktop app.
 
 ### Desktop app
@@ -78,6 +80,8 @@ Herstellersoftware.
 
 - **Admin** (Weboberfläche): Drucker hinzufügen, Räumen/Abteilungen/Benutzern zuordnen, alle Füllstände auf einen
   Blick, Wartung aus der Ferne (Reinigung, Berichte), Warnungen (z. B. Mail bei Toner unter 10 %).
+- **Drucker melden**: Für Modelle ohne PrintDock-Vorlage kann der Admin sie aus der Weboberfläche melden
+  (Modell, Produktnummer – keine Seriennummern, keine Adressen), wie in der Desktop-App.
 - **Benutzer**: sieht nur die eigenen Drucker mit Status und Füllstand; meldet sich aus der Desktop-App an.
 
 ### Desktop-App
